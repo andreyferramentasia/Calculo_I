@@ -1,9 +1,11 @@
 import streamlit as st
-from _1_limites_intuicao import show_limites_intuicao
-from _2_definicao_limites import show_definicao_limites
-from _3_propriedades_limites import show_propriedades_limites
-from _4_limite_lateral import show_limite_lateral
 from _0_conceitos_basicos import show_conceitos_basicos
+from _1_funcoes import show_introducao
+from _3_definicao_limites import show_definicao_limites
+from _2_limites_intuicao import show_limites_intuicao
+from _4_propriedades_limites import show_propriedades_limites
+from _5_limite_lateral import show_limite_lateral
+
 from calculo_I import ementa
 
 
@@ -21,6 +23,8 @@ def navbar():
         ],
 
         "Aulas": [
+            st.Page(show_introducao,
+                    title="Funções", icon="📈"),
             st.Page(show_limites_intuicao,
                     title="Limites e Intuição", icon="📐"),
             st.Page(show_definicao_limites,
