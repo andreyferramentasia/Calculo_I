@@ -14,7 +14,7 @@ def navbar():
     pages = {
         "Cálculo I":    [
             st.Page(ementa,
-                    title="Ementa do Curso de Cálculo I", icon="📚"),
+                    title="Ementa do Curso de Matemática Aplicada e Cálculo Diferencial e Integral I", icon="📚"),
         ],
 
         "Conceitos Básicos": [
@@ -45,6 +45,6 @@ def navbar():
         
         📧 andreygaspar.agsr@gmail.com
         """)
-        st.caption("Cálculo I - 2026")
+        st.caption("Matemática Aplicada e Cálculo Diferencial e Integral I - 2026")
 
     return nav.run()
